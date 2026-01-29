@@ -123,6 +123,17 @@ fetch(genericEndpoint, {
     console.log(err)
   })
 
+// eventId è un parametro della barra degli indirizzi
+if (eventId) {
+  // -> MODIFICA
+  // metodo da usare è PUT
+  // endpoint da usare era quello SPECIFICO (con id)
+} else {
+  // -> CREAZIONE EX NOVO
+  // metodo da usare è POST
+  // endpoint da usare era quello GENERICO
+}
+
 // PUT per MODIFICARE 1 UTENTE
 fetch(genericEndpoint + '/' + id, {
   // qui adesso dichiariamo i valori per rendere la nostra chiamata una POST
